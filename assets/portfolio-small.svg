@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="144" viewBox="0 0 288 144" role="img" aria-labelledby="title">
+<title id="title">Portfolio: zouhair-sakane.cv</title>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect x="1" y="1" width="286" height="142" rx="18" fill="#0b0f17" stroke="#263448" stroke-width="2"/>
+<path transform="translate(18 56) scale(1.25)" d="M2 12A10 10 0 1 0 22 12A10 10 0 1 0 2 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2" stroke="#f59e0b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" fill="none"/><text x="62" y="80" fill="#e6eff9" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Portfolio</text><path transform="translate(238 60) scale(1)" d="M5 19L19 5M6 5H19V18" stroke="#f59e0b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" fill="none"/>
+</svg>

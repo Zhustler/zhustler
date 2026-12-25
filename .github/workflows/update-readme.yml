@@ -1,0 +1,42 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install renderer
+        run: python -m pip install -r requirements.txt
+      - name: Fetch GitHub profile and contributions
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/update_stats.py
+      - name: Render data cards and accessible captions
+        run: python scripts/generate_banner.py --stats-only
+      - name: Publish changed files
+        run: |
+          git add -- README.md assets/stats.json assets/stats.svg assets/stats-small.svg assets/activity-fallback.svg assets/activity-small.svg
+          if git diff --cached --quiet; then
+            echo 'Profile is already up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh GitHub profile metrics'
+          git push
