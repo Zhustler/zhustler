@@ -21,7 +21,7 @@ I’m **Zouhair Sakane**, a Computer Science &amp; AI Engineering student at **F
     <td width="50%" valign="top">
       <picture>
         <source media="(max-width: 680px)" srcset="assets/toolkit-strip-small.svg">
-        <img src="assets/toolkit-strip.svg" width="100%" alt="Toolkit: Python, JavaScript, TypeScript, React, Linux, Docker, Git and Figma">
+        <img src="assets/toolkit-strip.svg" width="100%" alt="Toolkit: Python, JavaScript, c ,html,sql, React, Linux, Docker and Git ">
       </picture>
     </td>
     <td width="50%" valign="top">
