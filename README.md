@@ -14,7 +14,7 @@
 </p>
 <!-- END:stats -->
 
-I’m **Zouhair Sakane**, a Computer Science &amp; AI Engineering student at **Faculty Ben M'Sick** in Casablanca, Morocco. I’m moving from electrical engineering (OFPPT TS) into **Data Engineering** and **AI Engineering**. [Visit my portfolio ↗](https://zouhair-sakane.cv)
+I’m **Zouhair Sakane**, a Computer Science &amp; AI Engineering student at **Faculty Ben M'Sick** in Casablanca, Morocco. I’m studying **Data Engineering** and **AI Engineering**. [Visit my portfolio ↗](https://zouhair-sakane.cv)
 
 <table>
   <tr>
