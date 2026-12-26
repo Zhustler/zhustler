@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 680px)" srcset="assets/stats-small.svg">
-    <img src="assets/stats.svg" width="100%" alt="Repositories: 1; Stars: 0; Contributions: 0; Followers: 2. Contributions cover the last 365 days.">
+    <img src="assets/stats.svg" width="100%" alt="Repositories: 2; Stars: 0; Contributions: 5; Followers: 2. Contributions cover the last 365 days.">
   </picture>
 </p>
 <!-- END:stats -->
@@ -46,7 +46,7 @@ I’m **Zouhair Sakane**, a Computer Science &amp; AI Engineering student at **F
       <!-- START:activity -->
       <picture>
         <source media="(max-width: 680px)" srcset="assets/activity-small.svg">
-        <img src="assets/activity-fallback.svg" width="100%" alt="GitHub contributions over 365 days. Current streak: 0; Best streak: 0; This year: 0.">
+        <img src="assets/activity-fallback.svg" width="100%" alt="GitHub contributions over 365 days. Current streak: 1; Best streak: 1; This year: 5.">
       </picture>
       <!-- END:activity -->
     </td>

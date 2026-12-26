@@ -1,9 +1,11 @@
 {
   "calendar": {
-    "active": {},
-    "through": "2026-12-25"
+    "active": {
+      "2026-12-25": 5
+    },
+    "through": "2026-12-26"
   },
   "followers": 2,
-  "repositories": 1,
+  "repositories": 2,
   "stars": 0
 }
