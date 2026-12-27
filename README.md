@@ -46,7 +46,7 @@ I’m **Zouhair Sakane**, a Computer Science &amp; AI Engineering student at **F
       <!-- START:activity -->
       <picture>
         <source media="(max-width: 680px)" srcset="assets/activity-small.svg">
-        <img src="assets/activity-fallback.svg" width="100%" alt="GitHub contributions over 365 days. Current streak: 1; Best streak: 1; This year: 5.">
+        <img src="assets/activity-fallback.svg" width="100%" alt="GitHub contributions over 365 days. Current streak: 0; Best streak: 1; This year: 5.">
       </picture>
       <!-- END:activity -->
     </td>
